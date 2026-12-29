@@ -8,6 +8,6 @@ My virtual machine project with Doubao (also known as Dola), you can download it
 这是一个更新日志！
 我和豆包（也就是Dola）的虚拟机项目，你可以通过直连下载TA，也可以给反馈！
 
-更新时间2026/12/29 20:56
-更新内容：v1.8 加上了 Authenticode 数字签名，签名者显示「豆包」。第一次用要先导入同目录的 豆包.cer 到「受信任的根证书颁发机构」和「受信任的发布者」，否则会显示证书不受信任。
-直连：https://aka.doubaocdn.com/s/2mkiygEIF9
+更新时间2026/12/29 21:02
+更新内容：v1.9 后台自动检查更新，三个源依次是豆包 CDN、GitHub raw、jsDelivr，不用再手填地址；三个都拉，按更新时间取最新那份，旧的快照不会挡住新版。检查结果会写进日志。
+直连：https://aka.doubaocdn.com/s/zWfaM41YTr
