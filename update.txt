@@ -10,5 +10,5 @@ My virtual machine project with Doubao (also known as Dola), you can download it
 
 版本1.10
 更新时间2026/12/29 21:12
-更新内容：v1.10 启动先弹一个「正在检查更新」窗口，三个源一个一个试并逐行报进度，这期间关不掉；检查完按版本号比较：一样提示已是最新版，比日志低提示更新，比日志高提示版本错误。
-直连：https://aka.doubaocdn.com/s/hSMJFhWV5X
+更新内容：v1.10 启动先弹「正在检查更新」窗口，三个源一行一行试，关不掉；检查完按版本号比：一样提示已是最新版，低了提示更新，高了提示版本错误。另：检查更新按钮加了防连点，同一时间只跑一个检查。
+直连：https://aka.doubaocdn.com/s/8j0YVUzUvl
