@@ -15,6 +15,12 @@ The top block is the current release; the app reads only that one.
 History blocks are appended, never deleted.
 ========================================
 
+· 版本1.13
+更新时间2026/12/29 21:33
+更新内容：v1.13 修掉「点是也不更新」：手动检查更新不再用系统消息框，改成和启动检查同一套白框按钮，点哪个记哪个并写进日志；点确认前先清空残留点击。
+Update: v1.13 fixes the "yes still does not update" bug. The manual check no longer uses a system message box; it uses the same white-popup buttons as the startup check, logs which one was clicked, and clears stale clicks before waiting.
+直连：https://aka.doubaocdn.com/s/8Cu0NSjwjf
+
 · 版本1.12
 更新时间2026/12/29 21:30
 更新内容：v1.12 更新说明改成中英对照（更新内容一行中文、Update 一行英文），文件里从 v1.0 到 v1.12 的历史全保留，程序只认最上面那一块。
@@ -98,8 +104,8 @@ Update: v1.0 first version, web UI, deprecated.
 The newest block is repeated at the end for older builds that only read the last block.
 ========================================
 
-· 版本1.12
-更新时间2026/12/29 21:30
-更新内容：v1.12 更新说明改成中英对照（更新内容一行中文、Update 一行英文），文件里从 v1.0 到 v1.12 的历史全保留，程序只认最上面那一块。
-Update: v1.12 update notes are now bilingual (a Chinese line plus an English Update line). The full history from v1.0 to v1.12 is kept in this file, and the app only reads the top block.
-直连：https://aka.doubaocdn.com/s/D5sn3aAB1b
+· 版本1.13
+更新时间2026/12/29 21:33
+更新内容：v1.13 修掉「点是也不更新」：手动检查更新不再用系统消息框，改成和启动检查同一套白框按钮，点哪个记哪个并写进日志；点确认前先清空残留点击。
+Update: v1.13 fixes the "yes still does not update" bug. The manual check no longer uses a system message box; it uses the same white-popup buttons as the startup check, logs which one was clicked, and clears stale clicks before waiting.
+直连：https://aka.doubaocdn.com/s/8Cu0NSjwjf
