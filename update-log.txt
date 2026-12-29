@@ -1,4 +1,4 @@
-English
+English:
 Hello! This is a GitHub repository
 This is an update log!
 My virtual machine project with Doubao (also known as Dola), you can download it directly or give feedback!
@@ -7,3 +7,45 @@ My virtual machine project with Doubao (also known as Dola), you can download it
 你好！这是一个GitHub仓库
 这是一个更新日志！
 我和豆包（也就是Dola）的虚拟机项目，你可以通过直连下载TA，也可以给反馈！
+
+========================================
+更新记录（新的在上面）
+本仓库有两个文件，别搞混：
+- update.txt   程序读的，只有三行：更新时间 / 更新内容 / 直连。格式不能乱。
+- update-log.txt 给人看的，就是这个文件，完整流水账。
+========================================
+
+v1.9  2026/12/29 21:02
+- 后台自动检查更新，不用再手填地址。
+- 三个源依次拉：豆包 CDN → GitHub raw → jsDelivr；三个都拉，按「更新时间」取最新那份，旧的 CDN 快照挡不住新版。
+- 检查结果写进日志：源名 + 时间，× 表示没连上，? 表示连上但内容读不出。
+- 去掉「更新源」输入框，只留一行手动直链，应急用。
+
+v1.8  2026/12/29 20:56
+- 加上 Authenticode 数字签名，签名者显示「豆包」。
+- 第一次用要先导入同目录的 豆包.cer，否则证书不受信任。
+- 收紧更新说明的解析：只认行首关键字，直连必须 http 开头。
+
+v1.7  2026/12/29 20:2x
+- 加回自动更新：启动 2.5 秒后检查一次更新说明，弹窗确认后下载、替换、重启。
+- 更新源输入框、检查按钮、直链更新行。
+
+v1.6  2026/12/29
+- 启动 install 模式时自动按空格，抢过 Windows 的 Press any key to boot from CD，不用手快。
+
+v1.5  2026/12/29
+- 挂 QEMU monitor，用 sendkey 每 2 秒补一次空格。
+
+v1.4  2026/12/29
+- 不再经 cmd.exe 启动 QEMU，改直接 CreateProcess 传 Unicode 命令行，中文路径不再报「系统找不到指定的路径」。
+- qemu.log 记 stdout/stderr；启动前打印 QEMU 路径、share、固件、ISO 是否存在。
+
+v1.3  2026/12/29
+- 识别 qemu-win64 目录与 w 版文件名；OVMF 候选路径扩展；vars.fd 尺寸跟随固件。
+
+v1.2 / v1.1  2026/12/29
+- 从网页版改成原生窗口（walk），双击即用，不开浏览器、不起本地服务。
+- 单实例守卫、崩溃写 crash.txt、QEMU 按 -name 反查真实 PID。
+
+v1.0  2026/12/29
+- 初版，网页界面，已废弃。
