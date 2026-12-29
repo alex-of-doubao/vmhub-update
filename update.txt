@@ -12,3 +12,22 @@ My virtual machine project with Doubao (also known as Dola), you can download it
 更新时间2026/12/29 21:22
 更新内容：v1.11 不再开独立窗口，改成主窗口内盖一层半透明黑遮罩、中间一个白底弹窗，底下按钮点不到；检查和更新的进度都写在这个白框里，期间关不掉窗口。
 直连：https://aka.doubaocdn.com/s/BrNglRgBl9
+
+========================================
+历史记录 History
+下面这些只给人看，程序不读（行首不是关键字，解析时直接跳过）。
+Kept for humans only. The app ignores these lines.
+新版本永远写在上面那一段，历史只往下加、不删。
+New releases go in the block above; history is only appended, never deleted.
+========================================
+· v1.10 | 2026/12/29 21:12 | EN: Startup dims the main window, shows a white popup, tries the three sources one by one and compares version numbers. 中文：启动在主窗口内遮罩、弹白框，三个源逐个检查，按版本号比较。
+· v1.9  | 2026/12/29 21:02 | EN: Background auto-check, three sources (CDN, raw, jsDelivr), newest time wins. 中文：后台自动检查，三个源按顺序拉，按时间取最新那份。
+· v1.8  | 2026/12/29 20:56 | EN: Authenticode signature; the signer shows as Doubao. 中文：加了数字签名，签名者显示「豆包」。
+· v1.7  | 2026/12/29 20:20 | EN: Auto update check came back, with a confirm dialog. 中文：加回自动更新检查，带确认弹窗。
+· v1.6  | 2026/12/29 | EN: Sends a space automatically to get past "Press any key to boot from CD". 中文：自动补空格，抢过安装程序的按键提示。
+· v1.5  | 2026/12/29 | EN: QEMU monitor attached, sendkey every 2 seconds. 中文：挂 QEMU monitor，每 2 秒补一次空格。
+· v1.4  | 2026/12/29 | EN: QEMU launched with a Unicode command line, fixing Chinese paths. 中文：直接传 Unicode 命令行启动 QEMU，修中文路径问题。
+· v1.3  | 2026/12/29 | EN: Recognizes the portable qemu-win64 layout and firmware paths. 中文：识别便携版目录结构和固件路径。
+· v1.2  | 2026/12/29 | EN: Single-instance guard, crash log, real QEMU PID lookup. 中文：单实例守卫、崩溃日志、反查 QEMU 真实 PID。
+· v1.1  | 2026/12/29 | EN: Native window instead of the web UI. 中文：改成原生窗口，替代网页版。
+· v1.0  | 2026/12/29 | EN: First version, web UI, deprecated. 中文：初版网页界面，已废弃。
