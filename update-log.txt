@@ -19,6 +19,10 @@ New entries go on top. Old entries are kept, never deleted.
                  For humans: this file, full history, bilingual.
 ========================================
 
+v1.14 2026/12/29 21:40
+EN: Fixed the startup crash of v1.13. The main window layout is no longer touched (removing it made walk lay out with a nil layout and panic right away); the overlay is now positioned with several delayed passes. Overlay creation and the whole check flow are wrapped so a failure only skips the popup. A boot.log now records each startup step for diagnosis.
+中文：修掉 v1.13 打开就崩。不再动主窗口布局（摘掉布局会让 walk 用空布局排版，直接 panic）；遮罩改用多次延时纠偏；遮罩创建和检查流程都加了兜底，坏了只是不弹窗、不拖垮进程；新增 boot.log 记录启动到哪一步。
+
 v1.13 2026/12/29 21:33
 EN: Fixed the "clicking yes still does not update" bug. The manual check no longer depends on a system message box; it uses the same white-popup buttons as the startup check, logs the clicked button (1 = update, 2 = later), and clears stale clicks before waiting. The old message-box path was removed.
 中文：修掉「点是也不更新」：手动检查不再依赖系统消息框，改用和启动检查同一套白框按钮，点哪个就记哪个并写进日志，等待前先清掉残留点击；旧的系统消息框确认路径整段删掉。
