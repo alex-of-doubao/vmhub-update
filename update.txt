@@ -8,6 +8,7 @@ My virtual machine project with Doubao (also known as Dola), you can download it
 这是一个更新日志！
 我和豆包（也就是Dola）的虚拟机项目，你可以通过直连下载TA，也可以给反馈！
 
-更新时间2026/12/29 21:02
-更新内容：v1.9 后台自动检查更新，三个源依次是豆包 CDN、GitHub raw、jsDelivr，不用再手填地址；三个都拉，按更新时间取最新那份，旧的快照不会挡住新版。检查结果会写进日志。
-直连：https://aka.doubaocdn.com/s/zWfaM41YTr
+版本1.10
+更新时间2026/12/29 21:12
+更新内容：v1.10 启动先弹一个「正在检查更新」窗口，三个源一个一个试并逐行报进度，这期间关不掉；检查完按版本号比较：一样提示已是最新版，比日志低提示更新，比日志高提示版本错误。
+直连：https://aka.doubaocdn.com/s/hSMJFhWV5X
