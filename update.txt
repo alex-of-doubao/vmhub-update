@@ -8,26 +8,98 @@ My virtual machine project with Doubao (also known as Dola), you can download it
 这是一个更新日志！
 我和豆包（也就是Dola）的虚拟机项目，你可以通过直连下载TA，也可以给反馈！
 
-版本1.11
+========================================
+最上面一块是最新版，程序只读这一块。
+历史块只往下加，不删。
+The top block is the current release; the app reads only that one.
+History blocks are appended, never deleted.
+========================================
+
+· 版本1.12
+更新时间2026/12/29 21:30
+更新内容：v1.12 更新说明改成中英对照（更新内容一行中文、Update 一行英文），文件里从 v1.0 到 v1.12 的历史全保留，程序只认最上面那一块。
+Update: v1.12 update notes are now bilingual (a Chinese line plus an English Update line). The full history from v1.0 to v1.12 is kept in this file, and the app only reads the top block.
+直连：https://aka.doubaocdn.com/s/D5sn3aAB1b
+
+· 版本1.11
 更新时间2026/12/29 21:22
 更新内容：v1.11 不再开独立窗口，改成主窗口内盖一层半透明黑遮罩、中间一个白底弹窗，底下按钮点不到；检查和更新的进度都写在这个白框里，期间关不掉窗口。
+Update: v1.11 no longer opens a separate window. It dims the main window with a semi-transparent black layer and shows a white popup in the middle; everything underneath is unclickable, progress is written inside the white popup, and the window cannot be closed while it runs.
 直连：https://aka.doubaocdn.com/s/BrNglRgBl9
 
+· 版本1.10
+更新时间2026/12/29 21:12
+更新内容：v1.10 启动先检查更新，三个源一个个试，按版本号比较：一样提示已是最新版，低了提示更新，高了提示版本错误。
+Update: v1.10 checks for updates at startup, tries the three sources one by one, and compares version numbers: same means already latest, lower offers an update, higher reports a version mismatch.
+直连：https://aka.doubaocdn.com/s/8j0YVUzUvl
+
+· 版本1.9
+更新时间2026/12/29 21:02
+更新内容：v1.9 后台自动检查，三个源依次为豆包 CDN、GitHub raw、jsDelivr，按更新时间取最新那份。
+Update: v1.9 checks in the background with three sources (Doubao CDN, GitHub raw, jsDelivr) and keeps whichever update time is newest.
+直连：https://aka.doubaocdn.com/s/zWfaM41YTr
+
+· 版本1.8
+更新时间2026/12/29 20:56
+更新内容：v1.8 加上数字签名，签名者显示「豆包」，第一次用要先导入 豆包.cer。
+Update: v1.8 adds an Authenticode signature; the signer shows as Doubao. Import 豆包.cer first.
+直连：https://aka.doubaocdn.com/s/2mkiygEIF9
+
+· 版本1.7
+更新时间2026/12/29 20:20
+更新内容：v1.7 加回自动更新检查，带确认弹窗。
+Update: v1.7 brings back the automatic update check with a confirmation dialog.
+直连：https://aka.doubaocdn.com/s/uwghAVR1nr
+
+· 版本1.6
+更新时间2026/12/29 20:10
+更新内容：v1.6 启动安装模式时自动补空格，抢过「Press any key to boot from CD」。
+Update: v1.6 sends a space automatically so you never miss "Press any key to boot from CD".
+直连：https://aka.doubaocdn.com/s/CfjXUoxiBi
+
+· 版本1.5
+更新时间2026/12/29 20:00
+更新内容：v1.5 挂上 QEMU monitor，前五分钟每 2 秒补一次空格。
+Update: v1.5 attaches the QEMU monitor and pushes a space every 2 seconds for the first five minutes.
+直连：https://aka.doubaocdn.com/s/hMiOAe0ZVf
+
+· 版本1.4
+更新时间2026/12/29 19:40
+更新内容：v1.4 不再经 cmd.exe 启动 QEMU，改直接传 Unicode 命令行，修掉中文路径报错。
+Update: v1.4 launches QEMU with a Unicode command line instead of through cmd.exe, fixing the Chinese-path error.
+直连：https://aka.doubaocdn.com/s/hMiOAe0ZVf
+
+· 版本1.3
+更新时间2026/12/29 19:20
+更新内容：v1.3 识别便携版 qemu-win64 目录和 w 版文件名，OVMF 固件候选路径扩展。
+Update: v1.3 recognizes the portable qemu-win64 layout and the *w.exe naming, with more OVMF firmware paths.
+直连：https://aka.doubaocdn.com/s/uSffXYGvM8
+
+· 版本1.2
+更新时间2026/12/29 19:00
+更新内容：v1.2 单实例守卫、崩溃写 crash.txt、按 -name 反查 QEMU 真实 PID。
+Update: v1.2 adds a single-instance guard, crash.txt, and real QEMU PID lookup via -name.
+直连：https://aka.doubaocdn.com/s/uSffXYGvM8
+
+· 版本1.1
+更新时间2026/12/29 18:30
+更新内容：v1.1 从网页界面改成原生窗口，双击即用。
+Update: v1.1 switches from a web UI to a native window, usable with a double click.
+直连：https://aka.doubaocdn.com/s/uSffXYGvM8
+
+· 版本1.0
+更新时间2026/12/29 18:00
+更新内容：v1.0 初版，网页界面，已废弃。
+Update: v1.0 first version, web UI, deprecated.
+直连：https://aka.doubaocdn.com/s/QfZZBHswkS
+
 ========================================
-历史记录 History
-下面这些只给人看，程序不读（行首不是关键字，解析时直接跳过）。
-Kept for humans only. The app ignores these lines.
-新版本永远写在上面那一段，历史只往下加、不删。
-New releases go in the block above; history is only appended, never deleted.
+末尾把最新一块再抄一遍，照顾只读最后一段的旧版本。
+The newest block is repeated at the end for older builds that only read the last block.
 ========================================
-· v1.10 | 2026/12/29 21:12 | EN: Startup dims the main window, shows a white popup, tries the three sources one by one and compares version numbers. 中文：启动在主窗口内遮罩、弹白框，三个源逐个检查，按版本号比较。
-· v1.9  | 2026/12/29 21:02 | EN: Background auto-check, three sources (CDN, raw, jsDelivr), newest time wins. 中文：后台自动检查，三个源按顺序拉，按时间取最新那份。
-· v1.8  | 2026/12/29 20:56 | EN: Authenticode signature; the signer shows as Doubao. 中文：加了数字签名，签名者显示「豆包」。
-· v1.7  | 2026/12/29 20:20 | EN: Auto update check came back, with a confirm dialog. 中文：加回自动更新检查，带确认弹窗。
-· v1.6  | 2026/12/29 | EN: Sends a space automatically to get past "Press any key to boot from CD". 中文：自动补空格，抢过安装程序的按键提示。
-· v1.5  | 2026/12/29 | EN: QEMU monitor attached, sendkey every 2 seconds. 中文：挂 QEMU monitor，每 2 秒补一次空格。
-· v1.4  | 2026/12/29 | EN: QEMU launched with a Unicode command line, fixing Chinese paths. 中文：直接传 Unicode 命令行启动 QEMU，修中文路径问题。
-· v1.3  | 2026/12/29 | EN: Recognizes the portable qemu-win64 layout and firmware paths. 中文：识别便携版目录结构和固件路径。
-· v1.2  | 2026/12/29 | EN: Single-instance guard, crash log, real QEMU PID lookup. 中文：单实例守卫、崩溃日志、反查 QEMU 真实 PID。
-· v1.1  | 2026/12/29 | EN: Native window instead of the web UI. 中文：改成原生窗口，替代网页版。
-· v1.0  | 2026/12/29 | EN: First version, web UI, deprecated. 中文：初版网页界面，已废弃。
+
+· 版本1.12
+更新时间2026/12/29 21:30
+更新内容：v1.12 更新说明改成中英对照（更新内容一行中文、Update 一行英文），文件里从 v1.0 到 v1.12 的历史全保留，程序只认最上面那一块。
+Update: v1.12 update notes are now bilingual (a Chinese line plus an English Update line). The full history from v1.0 to v1.12 is kept in this file, and the app only reads the top block.
+直连：https://aka.doubaocdn.com/s/D5sn3aAB1b
