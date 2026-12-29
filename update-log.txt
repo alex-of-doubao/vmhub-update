@@ -19,6 +19,10 @@ New entries go on top. Old entries are kept, never deleted.
                  For humans: this file, full history, bilingual.
 ========================================
 
+v1.11 2026/12/29 21:22
+EN: No more a separate window. The check now dims the main window with a semi-transparent black layer and shows a white popup in the middle; everything underneath is unclickable. Progress and results are printed inside that white popup, and the main window cannot be closed while it runs.
+中文：不再开独立窗口，改成主窗口内盖一层半透明黑遮罩、中间一个白底弹窗，底下按钮点不到；检查和更新的进度都写在这个白框里，期间关不掉窗口。
+
 v1.10  2026/12/29 21:12
 EN: Startup now opens a "checking for updates" window first. The three sources are tried one by one with progress lines. That window cannot be closed (X and Alt+F4 do nothing); it closes itself when done. The result is compared by version number: same as the log -> "already latest"; lower -> offer update; higher -> "version mismatch". The Check button is now single-flight, so repeated clicks no longer spam the log.
 中文：启动先进「正在检查更新」窗口，三个源一行一行试并报进度，期间关不掉（X、Alt+F4 无效），检查完自己关。结果按版本号比：和日志一样提示「已是最新版」，低于日志提示更新，高于日志提示「版本错误」。检查更新按钮加了防连点，同一时间只跑一个检查。
