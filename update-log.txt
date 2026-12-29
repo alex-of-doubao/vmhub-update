@@ -1,0 +1,9 @@
+English
+Hello! This is a GitHub repository
+This is an update log!
+My virtual machine project with Doubao (also known as Dola), you can download it directly or give feedback!
+
+中文：
+你好！这是一个GitHub仓库
+这是一个更新日志！
+我和豆包（也就是Dola）的虚拟机项目，你可以通过直连下载TA，也可以给反馈！
