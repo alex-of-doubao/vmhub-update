@@ -1,0 +1,13 @@
+English：
+Hello! This is a GitHub repository
+This is an update log!
+My virtual machine project with Doubao (also known as Dola), you can download it directly or give feedback!
+
+中文：
+你好！这是一个GitHub仓库
+这是一个更新日志！
+我和豆包（也就是Dola）的虚拟机项目，你可以通过直连下载TA，也可以给反馈！
+
+更新时间2026/12/29 20:50
+更新内容：v1.8 首次发布。修了中文路径导致 QEMU 打不开镜像的问题；装系统时自动替你按空格；加了启动检查更新、从链接更新。
+直连：https://aka.doubaocdn.com/s/4UkYwbwBTm
