@@ -19,6 +19,10 @@ New entries go on top. Old entries are kept, never deleted.
                  For humans: this file, full history, bilingual.
 ========================================
 
+v1.13 2026/12/29 21:33
+EN: Fixed the "clicking yes still does not update" bug. The manual check no longer depends on a system message box; it uses the same white-popup buttons as the startup check, logs the clicked button (1 = update, 2 = later), and clears stale clicks before waiting. The old message-box path was removed.
+中文：修掉「点是也不更新」：手动检查不再依赖系统消息框，改用和启动检查同一套白框按钮，点哪个就记哪个并写进日志，等待前先清掉残留点击；旧的系统消息框确认路径整段删掉。
+
 v1.12 2026/12/29 21:30
 EN: update.txt now uses bilingual blocks (a Chinese 更新内容 line plus an English Update line), keeps the full history from v1.0, and repeats the newest block at the end for older builds. The parser reads only the top block.
 中文：update.txt 改成中英对照的块（更新内容一行中文 + Update 一行英文），从 v1.0 起的历史全部保留，末尾再抄一遍最新块照顾旧版程序；解析只取最上面那块。
