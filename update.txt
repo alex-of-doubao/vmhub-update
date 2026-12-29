@@ -15,6 +15,12 @@ The top block is the current release; the app reads only that one.
 History blocks are appended, never deleted.
 ========================================
 
+· 版本1.14
+更新时间2026/12/29 21:40
+更新内容：v1.14 修掉「打开就炸」：不再修改主窗口的布局（摘掉布局会让 walk 内部拿空布局排版直接崩），遮罩位置改用多次纠偏；遮罩创建与检查流程都加了兜底，出错只跳过弹窗、不拖垮进程；新增 boot.log 记录启动到哪一步。
+Update: v1.14 fixes the startup crash. It no longer touches the main window layout (a nil layout inside walk caused an immediate panic); the overlay is repositioned a few times instead. Overlay creation and the check flow are now guarded so a failure only skips the popup, and a new boot.log records how far startup got.
+直连：https://aka.doubaocdn.com/s/706csi8SSU
+
 · 版本1.13
 更新时间2026/12/29 21:33
 更新内容：v1.13 修掉「点是也不更新」：手动检查更新不再用系统消息框，改成和启动检查同一套白框按钮，点哪个记哪个并写进日志；点确认前先清空残留点击。
@@ -104,8 +110,8 @@ Update: v1.0 first version, web UI, deprecated.
 The newest block is repeated at the end for older builds that only read the last block.
 ========================================
 
-· 版本1.13
-更新时间2026/12/29 21:33
-更新内容：v1.13 修掉「点是也不更新」：手动检查更新不再用系统消息框，改成和启动检查同一套白框按钮，点哪个记哪个并写进日志；点确认前先清空残留点击。
-Update: v1.13 fixes the "yes still does not update" bug. The manual check no longer uses a system message box; it uses the same white-popup buttons as the startup check, logs which one was clicked, and clears stale clicks before waiting.
-直连：https://aka.doubaocdn.com/s/8Cu0NSjwjf
+· 版本1.14
+更新时间2026/12/29 21:40
+更新内容：v1.14 修掉「打开就炸」：不再修改主窗口的布局（摘掉布局会让 walk 内部拿空布局排版直接崩），遮罩位置改用多次纠偏；遮罩创建与检查流程都加了兜底，出错只跳过弹窗、不拖垮进程；新增 boot.log 记录启动到哪一步。
+Update: v1.14 fixes the startup crash. It no longer touches the main window layout (a nil layout inside walk caused an immediate panic); the overlay is repositioned a few times instead. Overlay creation and the check flow are now guarded so a failure only skips the popup, and a new boot.log records how far startup got.
+直连：https://aka.doubaocdn.com/s/706csi8SSU
