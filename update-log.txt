@@ -19,6 +19,10 @@ New entries go on top. Old entries are kept, never deleted.
                  For humans: this file, full history, bilingual.
 ========================================
 
+v1.16 2026/12/31 20:35
+EN: Fixed the garbled Chinese in the elevation PowerShell window. The generated .ps1 is now saved with a UTF-8 BOM, because Windows PowerShell 5.1 reads a BOM-less .ps1 with the local ANSI code page and mangles UTF-8 Chinese. A BOM works for both PowerShell 5.1 and 7.
+中文：修掉「开启硬件加速」弹出的 PowerShell 窗口中文乱码。生成的 .ps1 改成带 UTF-8 BOM：Windows PowerShell 5.1 读没有 BOM 的脚本会按本地 ANSI 代码页解码，UTF-8 中文全变乱码；加 BOM 后 5.1 和 7 都正常。
+
 v1.15 2026/12/31 20:22
 EN: Fixed "overlay could not be created". Root cause: walk's Synchronize only queues the function on the UI thread and returns at once, so reading a result immediately after gave nil. Overlay creation, result display and closing now all wait for the UI thread. Note: the code signing certificate was regenerated, so 豆包.cer must be imported again.
 中文：修掉「遮罩建不出来」。根因是 walk 的 Synchronize 只是把函数排到界面线程就返回，不会等它执行，紧跟着读结果永远是空值。现在遮罩创建、结果展示、关闭都改成等界面线程执行完再继续。注意：这次重新生成了签名证书，豆包.cer 需要重新导入。
