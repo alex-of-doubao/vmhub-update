@@ -15,6 +15,12 @@ The top block is the current release; the app reads only that one.
 History blocks are appended, never deleted.
 ========================================
 
+· 版本1.16
+更新时间2026/12/31 20:35
+更新内容：v1.16 修掉「开启硬件加速」那个 PowerShell 窗口的中文乱码：脚本改成带 UTF-8 BOM 存盘。Windows PowerShell 5.1 读没有 BOM 的 .ps1 会按本地代码页（简中是 GBK）解码，UTF-8 中文就全乱。BOM 比转 ANSI 稳，PowerShell 7 也认。
+Update: v1.16 fixes the garbled Chinese in the "enable hardware acceleration" PowerShell window. The script is now saved with a UTF-8 BOM: Windows PowerShell 5.1 decodes a .ps1 without a BOM using the local code page (GBK on Chinese systems), so UTF-8 Chinese turns into mojibake. A BOM is safer than converting to ANSI and works on PowerShell 7 too.
+直连：https://aka.doubaocdn.com/s/jVJc3yG50L
+
 · 版本1.15
 更新时间2026/12/31 20:22
 更新内容：v1.15 修掉「遮罩建不出来」：walk 的 Synchronize 只是排队后立即返回，不是等它执行完，之前排完队马上读结果，读到的永远是空值。现在改成排队后等界面线程执行完再继续；遮罩、结果、关闭全部走这套。
@@ -116,8 +122,8 @@ Update: v1.0 first version, web UI, deprecated.
 The newest block is repeated at the end for older builds that only read the last block.
 ========================================
 
-· 版本1.15
-更新时间2026/12/31 20:22
-更新内容：v1.15 修掉「遮罩建不出来」：walk 的 Synchronize 只是排队后立即返回，不是等它执行完，之前排完队马上读结果，读到的永远是空值。现在改成排队后等界面线程执行完再继续；遮罩、结果、关闭全部走这套。
-Update: v1.15 fixes "overlay could not be created". walk's Synchronize only queues the call and returns immediately, it does not wait; reading the result right after always gave a zero value. Every UI step now waits for the UI thread to finish, including overlay creation, showing the result, and closing.
-直连：https://aka.doubaocdn.com/s/VWKNSBe899
+· 版本1.16
+更新时间2026/12/31 20:35
+更新内容：v1.16 修掉「开启硬件加速」那个 PowerShell 窗口的中文乱码：脚本改成带 UTF-8 BOM 存盘。Windows PowerShell 5.1 读没有 BOM 的 .ps1 会按本地代码页（简中是 GBK）解码，UTF-8 中文就全乱。BOM 比转 ANSI 稳，PowerShell 7 也认。
+Update: v1.16 fixes the garbled Chinese in the "enable hardware acceleration" PowerShell window. The script is now saved with a UTF-8 BOM: Windows PowerShell 5.1 decodes a .ps1 without a BOM using the local code page (GBK on Chinese systems), so UTF-8 Chinese turns into mojibake. A BOM is safer than converting to ANSI and works on PowerShell 7 too.
+直连：https://aka.doubaocdn.com/s/jVJc3yG50L
